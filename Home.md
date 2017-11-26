@@ -10,6 +10,6 @@ A few simple example programs is provided here to illustrate how to produce plot
 * [Example 1](https://github.com/PeterRochford/MarkerTransparency/wiki/Marker-Transparency-Example-1)
 ([marker1.m](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker1.m), [marker1.png](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker1_example.png))
 * [Example 2](https://github.com/PeterRochford/MarkerTransparency/wiki/Marker-Transparency-Example-2)
-([marker2.m](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker2.m), [marker2.png](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker1_example.png))
+([marker2.m](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker2.m), [marker2.png](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker2_example.png))
 * [Example 3](https://github.com/PeterRochford/MarkerTransparency/wiki/Marker-Transparency-Example-3)
 ([marker3.m](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker3.m), [marker3.png](https://github.com/PeterRochford/MarkerTransparency/blob/master/Examples/marker3_example.png))
